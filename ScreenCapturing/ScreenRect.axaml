@@ -1,0 +1,30 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="ScreenCapturing.ScreenRect"
+		WindowState="FullScreen"
+		Background="Transparent"
+		TransparencyLevelHint="Transparent"
+		Title="ScreenRect"
+	    >
+	<Grid>
+		<Canvas Name="paintSurface" Background="Transparent" PointerPressed="Canvas_MouseDown" PointerReleased="Canvas_MouseUp" PointerMoved="Canvas_MouseMoved">
+			<Image Name="backImg"></Image>
+				<WrapPanel Name="btnWrap" Canvas.Left="10" Canvas.Top="10" Background="White">
+				<Button
+					HorizontalContentAlignment="Center"
+					Width="100"
+					Click="OnSaveClick"
+				>Save</Button>
+				<Button
+					HorizontalContentAlignment="Center"
+					Width="100"
+					Click="OnCancelClick"
+				>Cancel</Button>
+			</WrapPanel>
+			
+		</Canvas>
+	</Grid>
+</Window>
